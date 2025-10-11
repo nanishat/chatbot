@@ -1,8 +1,9 @@
-import userImg from '../assets/user.png';
+import dayjs from 'dayjs';
+import userImg from '../assets/Gojo.jpeg';
 import robotImg from '../assets/robot.png';
 import './ChatMessage.css'
 
-function ChatMessage({ message, sender }) {
+function ChatMessage({ message, sender, time }) {
   return (
     <div
       className={
@@ -17,6 +18,11 @@ function ChatMessage({ message, sender }) {
 
       <div className="chat-message-text">
         {message}
+        {time && (
+          <div className="chat-message-time">
+            {dayjs(time).format('h:mma')}
+          </div>
+        )}
       </div>
 
       {sender === 'user' && (

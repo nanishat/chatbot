@@ -1,8 +1,8 @@
 import { useState } from "react";
+import dayjs from "dayjs";
 import { Chatbot } from 'supersimpledev';
 import loadingImg from '../assets/loading-spinner.gif';
 import './ChatInput.css';
-
 
 function ChatInput({ chatMessages, setChatMessages }) {
 
@@ -22,12 +22,15 @@ function ChatInput({ chatMessages, setChatMessages }) {
   }
 
   async function sendMessage() {
+
+    // user input
     const newChatMessages = [
       ...chatMessages,
       {
         message: inputText,
         sender: 'user',
-        key: crypto.randomUUID()
+        key: crypto.randomUUID(),
+        time: dayjs().valueOf()
       }
     ]
 
@@ -50,15 +53,18 @@ function ChatInput({ chatMessages, setChatMessages }) {
       }
     ])
 
+    // robot input
     const response = await Chatbot.getResponseAsync(inputText);
     setChatMessages([
       ...newChatMessages,
       {
         message: response,
         sender: 'robot',
-        key: crypto.randomUUID()
+        key: crypto.randomUUID(),
+        time: dayjs().valueOf()
       }
     ])
+
     setIsLoading(false);
   }
 
