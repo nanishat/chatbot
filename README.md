@@ -1,16 +1,68 @@
-# React + Vite
+# Chatbot 🤖
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A lightweight chatbot built with **React.js** and **Day.js**, designed for experimenting with conversational UIs and basic response logic.  
+The project serves as a clean starting point for building your own AI or rule-based chat assistant.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🧠 Handles basic backend replies  
+- ⚡ Fast development setup with Vite  
+- 🕒 Time formatting and display powered by Day.js  
+- 🔧 Modular and easy-to-extend structure  
+- 🪪 MIT licensed for full freedom of use and modification  
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧰 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React.js  
+- **Date Utility:** Day.js  
+- **Build Tool:** Vite  
+- **License:** MIT  
+
+---
+
+## 📦 Getting Started
+
+### Prerequisites
+Make sure you have the following installed:
+- Node.js (>= 18 recommended)
+- npm or yarn
+
+### Installation
+Clone the repository and install dependencies:
+```bash
+git clone https://github.com/nanishat/chatbot.git
+cd chatbot
+npm install
+npm run dev
+```
+Your app should now be running on http://localhost:5173
+ (Vite’s default port).
+
+---
+
+## 🧠 Future Scope
+
+- Integrate NLP or AI-based response generation
+
+- Add chat history persistence
+
+- Support API-based message handling (e.g., OpenAI, Dialogflow)
+
+- Enhance UI/UX with animations and themes
+
+---
+
+## 🤝 Contributing
+
+Pull requests are welcome. For major changes, please open an issue first to discuss what you’d like to modify or add.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License — see the LICENSE
+ file for details.
